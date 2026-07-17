@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Patient Details</title>
+
+</head>
+
+<body>
+
+<h1>Patient Details</h1>
+
+<p>Name :
+<span id="name"></span></p>
+
+<p>Email :
+<span id="email"></span></p>
+
+<p>Phone :
+<span id="phone"></span></p>
+
+<p>Gender :
+<span id="gender"></span></p>
+
+<p>DOB :
+<span id="dob"></span></p>
+
+<p>Age :
+<span id="age"></span></p>
+
+<p>Symptoms :
+<span id="symptoms"></span></p>
+
+<p>Height :
+<span id="height"></span></p>
+
+<p>Weight :
+<span id="weight"></span></p>
+
+<script>
+
+document.getElementById("name").innerHTML=localStorage.getItem("name");
+
+document.getElementById("email").innerHTML=localStorage.getItem("email");
+
+document.getElementById("phone").innerHTML=localStorage.getItem("phone");
+
+document.getElementById("gender").innerHTML=localStorage.getItem("gender");
+
+document.getElementById("dob").innerHTML=localStorage.getItem("dob");
+
+document.getElementById("age").innerHTML=localStorage.getItem("age");
+
+document.getElementById("symptoms").innerHTML=localStorage.getItem("symptoms");
+
+document.getElementById("height").innerHTML=localStorage.getItem("height");
+
+document.getElementById("weight").innerHTML=localStorage.getItem("weight");
+
+</script>
+
+</body>
+
+</html>

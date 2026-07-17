@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>MEDICAL CAMP</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<form id="patientForm">
+		<fieldset>
+			<legend style="text-align: center;">PATIENT REGISTERATION FORM </legend>
+			<p>
+				<label for="name">Name:</label>
+				<input type="text" id="name" name="name"><br><br>
+			</p>
+			<p>
+				<label for="email">Email:</label>
+				<input type="email" id="email" name="email"><br><br>
+			</p>
+			<p>
+				<label for="phone">Phone Number:</label>
+				<input type="tel" id="phone" name="phone"><br><br>
+			</p>
+			<p>
+				<label for="gender">Gender:</label>
+				<select id="gender" name="gender">
+					<option value="male">Male</option>
+					<option value="female">Female</option>
+					<option value="other">Other</option>
+				</select><br><br>
+			</p>
+			<p>
+				<label for="dob">Date of Birth:</label>
+				<input type="date" id="dob" name="dob"><br><br>
+			</p>
+			<p>
+				<label for="age">Age:</label>
+				<input type="number" id="age" name="age"><br><br>
+			</p>
+			<p>
+				<label for="before_blood_donating">Have you donated blood?</label>
+				<input type="radio" id="yes" name="before_blood_donating" value="yes">
+				<label for="yes">Yes</label>
+				<input type="radio" id="no" name="before_blood_donating" value="no">
+				<label for="no">No</label><br><br>
+			</p>
+			<p>
+				<label for="before_blood_donating">How Often have you donated blood?</label>
+				<input type="radio" id="First time" name="before_blood_donating" value="First time">
+				<label for="First time">First time</label>
+				<input type="radio" id="Once a year" name="before_blood_donating" value="Once a year">
+				<label for="Once a year">Once a year</label>
+				<input type="radio" id="Twice a Year" name="before_blood_donating" value="Twice a year">
+				<label for="Twice a Year">Twice a Year</label>
+				<input type="radio" id="Regular Donar" name="before_blood_donating" value="Regular Donar">
+	
+				<label for="Regular Donar">Regular Donar</label><br><br>
+			</p>
+			<p>
+				<label for="caddress">SYMPTOMS:</label>
+				<textarea id="caddress" name="caddress"></textarea><br><br>
+			</p>
+			<p>
+				<label for="height">Height:</label>
+				<input type="number" id="height" name="height"><br><br>
+			</p>
+			<p>
+				<label for="weight">Weight:</label>
+				<input type="number" id="weight" name="weight"><br><br>
+			</p>
+			<label for="recent-surgery">Have you had any recent surgeries?</label>
+            <input type="radio" id="yes-recent-surgery" name="recent-surgery" value="yes">
+            <label for="yes-recent-surgery">Yes</label>
+            <input type="radio" id="no-recent-surgery" name="recent-surgery" value="no">
+            <label for="no-recent-surgery">No</label><br><br>
+            <label for="recent-illness">Have you had any recent illnesses?</label>
+            <input type="radio" id="yes-recent-illness" name="recent-illness" value="yes">
+            <label for="yes-recent-illness">Yes</label>
+            <input type="radio" id="no-recent-illness" name="recent-illness" value="no">
+            <label for="no-recent-illness">No</label><br><br>
+            <label for="travel">Have you traveled recently?</label>
+            <input type="radio" id="yes-travel" name="travel" value="yes">
+            <label for="yes-travel">Yes</label>
+            <input type="radio" id="no-travel" name="travel" value="no">
+            <label for="no-travel">No</label><br><br>
+            <label for="allergies">Do you have any allergies?</label>
+            <input type="radio" id="yes-allergies" name="allergies" value="yes">
+            <label for="yes-allergies">Yes</label>
+            <input type="radio" id="no-allergies" name="allergies" value="no">
+            <label for="no-allergies">No</label><br><br>
+            <label for="allergy-details">How many days you have these symptoms:</label>
+            <textarea id="allergy-details" name="allergy-details"></textarea><br><br>
+            <label for="previous-diagnoses">Previous diagnoses:</label>
+            <input type="checkbox" id="hepatitis" name="previous-diagnoses" value="hepatitis">
+            <label for="hepatitis">Hepatitis</label>
+            <input type="checkbox" id="hiv-aids" name="previous-diagnoses" value="hiv-aids">
+            <label for="hiv-aids">HIV/AIDS</label>
+            <input type="checkbox" id="heart-disease" name="previous-diagnoses" value="heart-disease">
+            <label for="heart-disease">Heart disease</label>
+			<input type="checkbox" id="NA" name="previous-diagnoses" value="NA">
+            <label for="NA">NA</label><br><br>
+			<p>
+				<input type="submit" value="Submit"> 
+				<input type="reset" value="Reset">
+			</p>
+		</fieldset>
+		<p>
+			<label for="description"> "Join us for a life-saving blood donation event. Your contribution will help patients in need of transfusions for surgery, trauma, cancer treatments, and chronic illnesses. Please ensure you meet the eligibility requirements and fill out this form honestly to ensure a safe and successful donation experience. Thank you for your generosity!"<br><br>
+
+				This ensures the donor is well-informed and provides enough personal and medical details to determine eligibility for donation.
+
+            </label>
+\			<br><br>
+		</p>
+
+
+		<script>
+
+document.getElementById("patientForm").addEventListener("submit", function(event){
+
+event.preventDefault();
+
+localStorage.setItem("name", document.getElementById("name").value);
+localStorage.setItem("email", document.getElementById("email").value);
+localStorage.setItem("phone", document.getElementById("phone").value);
+localStorage.setItem("gender", document.getElementById("gender").value);
+localStorage.setItem("dob", document.getElementById("dob").value);
+localStorage.setItem("age", document.getElementById("age").value);
+localStorage.setItem("symptoms", document.getElementById("caddress").value);
+localStorage.setItem("height", document.getElementById("height").value);
+localStorage.setItem("weight", document.getElementById("weight").value);
+
+window.location.href="result.html";
+
+});
+
+</script>
+	</form>
+</body>
